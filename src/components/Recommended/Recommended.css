@@ -1,0 +1,37 @@
+.Recommended
+{
+    width:32.5%;
+   
+}
+.sidevideo-list
+{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    padding-right: 10px;
+}
+.sidevideo-list img{
+    width:50%;
+    border-radius: 5px;
+}
+.vid-info{
+    margin-left: 10px;
+    width: 60%;
+}
+.vid-info h4
+{
+  font-size:13px ;
+  margin-bottom:5px ;
+
+}
+.vid-info .view
+{
+    font-size: large;
+    color: rgb(61, 57, 57);
+}
+@media (max-width:900px) {
+    .Recommended{
+        width: 100%;
+    }
+    
+}

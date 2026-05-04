@@ -1,0 +1,81 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    position: sticky;
+    background-color: #fff;
+    top:0px;
+    z-index: 10;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    padding: 20px 2%;
+   
+  flex-wrap: wrap;  
+  width: 100%;
+
+}
+.navleft .menu-icon
+{
+    width:22px;
+    margin-right: 25px;
+}
+.navleft .logo
+{
+    width:140px
+}
+.navmiddle .input
+{
+ border: 1px solid #ccc;
+ padding: 8px ;
+ border-radius: 25px;
+ display: flex;
+ align-items: center;
+ 
+
+}
+.navmiddle .inputbox
+{
+    border: none;
+    outline: none;
+    width: 400px;
+    background: transparent;
+    
+}
+.navright img
+{
+ width:25px;
+ margin-right: 25px;
+}
+
+.navright .profile
+{
+    width:38px;
+    border-radius: 50%;
+}
+
+@media(max-width:900px)
+{
+    .menu-icon{
+        display: none;
+    }
+    .navright img
+    {
+        display: none;
+    }
+    .navright .profile{
+        display: block;
+        width: 30px;
+    }
+    .navmiddle .input
+    {
+        width: 200px;
+        padding-right: 20px;
+        
+    }
+    .navleft .logo
+    {
+        width: 100px;
+    }
+   .search-icon
+   {
+    margin-right: 10px;
+   }
+}
